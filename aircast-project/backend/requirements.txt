@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+numpy
+joblib
+scikit-learn
+xgboost
+openmeteo-requests
+requests-cache
+retry-requests
+pydantic
